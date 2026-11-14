@@ -1,0 +1,11 @@
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: 'Python 101' is currently unavailable.
+Bob borrowed: Magazine: Tech Monthly (Issue 42) (ID 2)
+Could not borrow: Bob has reached the borrow limit of 1 items.
+Could not return: 'Inception' is not in Alice's borrowed list.
+------------------------------
+Book: Python 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Magazine: Tech Monthly (Issue 42) (ID 2) -> late fee for 3 days: Rs 3
+DVD: Inception (148 mins) (ID 3) -> late fee for 3 days: Rs 15
+------------------------------
+Total items created: 3
